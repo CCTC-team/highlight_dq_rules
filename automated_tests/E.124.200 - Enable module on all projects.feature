@@ -8,13 +8,13 @@ Scenario: E.124.200 - Enable module on all projects by default
     When I click on the link labeled "Control Center"
     When I click on the link labeled "Manage"
     Then I should see "External Modules - Module Manager"
-    Then I should see "Highlight DQ Rules - v1.1.2"
+    Then I should see "Highlight DQ Rules - v1.1.3"
     And I should NOT see "Enabled for All Projects"
     
     When I click on the button labeled "Configure"
     And I check the checkbox labeled "Enable module on all projects by default"
     And I click on the button labeled "Save"
-    Then I should see "Highlight DQ Rules - v1.1.2"
+    Then I should see "Highlight DQ Rules - v1.1.3"
     And I should see "Enabled for All Projects"
     And I logout
     
@@ -22,7 +22,7 @@ Scenario: E.124.200 - Enable module on all projects by default
     When I create a new project named "E.124.200" by clicking on "New Project" in the menu bar, selecting "Practice / Just for fun" from the dropdown, choosing file "fixtures/cdisc_files/Project_redcap_val_nodata.xml", and clicking the "Create Project" button
     And I click on the second link labeled "Manage"
     Then I should see "External Modules - Project Module Manager"
-    And I should see "Highlight DQ Rules - v1.1.2"
+    And I should see "Highlight DQ Rules - v1.1.3"
     And I should see "Enabled for All Projects"
     And I logout
 
@@ -33,7 +33,7 @@ Scenario: E.124.200 - Enable module on all projects by default
     And I click on the button labeled "Disable"
     Then I should see "Disable module?"
     When I click on the button labeled "Disable module"
-    Then I should NOT see "Highlight DQ Rules - v1.1.2"
+    Then I should NOT see "Highlight DQ Rules - v1.1.3"
     And I logout
 
     # Verify no exceptions are thrown in the system
