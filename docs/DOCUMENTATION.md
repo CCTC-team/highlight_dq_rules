@@ -38,7 +38,7 @@ The module uses External Module Framework version 14. `config.json` sets no PHP 
 ### Directory Structure
 
 ```
-highlight_dq_rules_v1.1.2/
+highlight_dq_rules_v1.1.3/
 ├── config.json
 ├── HighlightDQRulesModule.php
 ├── DOCUMENTATION.md
